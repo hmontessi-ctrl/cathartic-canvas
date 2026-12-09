@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cathartic Expressions — Your Kids' Art Belongs on the Wall</title>
+<meta name="description" content="Send Catalina the shoebox of your children's artwork. She hand layers the originals into one sealed, gallery ready canvas for your wall.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#FAF6F0; --paper:#FFFDF9; --ink:#262019; --muted:#6E6257;
+  --gold:#A97C50; --gold-d:#8C6238; --line:#E5DACA; --rose:#C4576E;
+  --radius:14px; --hdr:76px;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',Helvetica,Arial,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--ivory);color:var(--ink);font-size:17px;line-height:1.6}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+section{scroll-margin-top:calc(var(--hdr) + 14px)}
+.sec{padding:60px 0}
+.kicker{font-size:12.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-d);font-weight:600;text-align:center}
+h1,h2{font-family:var(--serif);font-weight:600;line-height:1.08}
+h2{font-size:clamp(32px,4.4vw,46px);text-align:center;margin-top:12px}
+.lead{color:var(--muted);max-width:640px;margin:16px auto 0;text-align:center;font-size:18px}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:999px;padding:14px 28px;font:inherit;font-weight:600;font-size:16px;text-decoration:none;cursor:pointer;border:1.5px solid var(--ink);transition:.25s}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--gold-d);border-color:var(--gold-d)}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{border-color:var(--gold-d);color:var(--gold-d)}
+/* header */
+header{position:fixed;inset:0 0 auto;height:var(--hdr);background:var(--ivory);border-bottom:1px solid var(--line);z-index:100}
+.hbar{height:var(--hdr);display:flex;align-items:center;gap:26px}
+.brand{text-decoration:none;line-height:1.05}
+.brand .bname{font-family:var(--serif);font-size:26px;font-weight:700;letter-spacing:.01em}
+.brand .bsub{display:block;font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold-d);font-weight:600;margin-top:2px}
+nav.mainnav{margin-left:auto;display:flex;gap:28px}
+nav.mainnav a{text-decoration:none;font-size:15.5px;font-weight:500;color:var(--ink)}
+nav.mainnav a:hover{color:var(--gold-d)}
+.hcta{margin-left:6px;padding:11px 22px;font-size:15px}
+.burger{display:none;margin-left:auto;background:none;border:1.5px solid var(--ink);border-radius:10px;width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.burger span{display:block;width:20px;height:2px;background:var(--ink)}
+.mmenu{display:none;background:var(--ivory);border-bottom:1px solid var(--line);padding:10px 22px 18px}
+.mmenu.open{display:block}
+.mmenu a{display:block;padding:11px 2px;text-decoration:none;font-weight:500;border-bottom:1px solid var(--line)}
+.mmenu a:last-child{border-bottom:none}
+/* hero */
+.hero{padding:calc(var(--hdr) + 46px) 0 56px;background:linear-gradient(180deg,#FDF9F3, var(--ivory))}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(42px,5.6vw,64px)}
+.hero h1 em{font-style:italic;color:var(--gold-d)}
+.hero .sub{color:var(--muted);font-size:19px;margin-top:20px;max-width:480px}
+.hero .cta{display:flex;gap:13px;margin-top:30px;flex-wrap:wrap}
+.hero .note{margin-top:18px;font-size:14.5px;color:var(--muted);letter-spacing:.04em}
+.hero-ph{border-radius:var(--radius);overflow:hidden;box-shadow:0 30px 60px rgba(38,32,25,.20);position:relative}
+.hero-ph img{width:100%;height:560px;object-fit:cover;animation:drift 26s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1)}to{transform:scale(1.09)}}
+@media (prefers-reduced-motion:reduce){.hero-ph img{animation:none}}
+/* trust strip */
+.strip{border-block:1px solid var(--line);background:var(--paper)}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:12px 34px;justify-content:center;padding-top:18px;padding-bottom:18px}
+.strip span{font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+.strip b{color:var(--gold-d);font-weight:600}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:stretch}
+.split .ph{border-radius:var(--radius);overflow:hidden;height:520px}
+.split .ph img{width:100%;height:100%;object-fit:cover}
+.split .tx{display:flex;flex-direction:column;justify-content:center}
+.split .tx .kicker{text-align:left}
+.split .tx h2{text-align:left}
+.split .tx p{color:var(--muted);margin-top:16px;font-size:17.5px}
+.split .tx .sig{font-family:var(--serif);font-style:italic;font-size:24px;color:var(--ink);margin-top:22px}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.gal figure{border-radius:var(--radius);overflow:hidden;height:340px;position:relative}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gal figure:hover img{transform:scale(1.05)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 12px;background:linear-gradient(0deg,rgba(20,15,10,.72),transparent);color:#fff;font-size:14.5px;letter-spacing:.05em}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;display:flex;flex-direction:column}
+.step .n{font-family:var(--serif);font-size:44px;color:var(--gold);line-height:1}
+.step h3{font-family:var(--serif);font-size:24px;margin-top:12px}
+.step p{color:var(--muted);font-size:15.5px;margin-top:8px}
+/* pricing */
+.prices{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px;align-items:stretch}
+.price{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;display:flex;flex-direction:column;position:relative}
+.price.hot{border:2px solid var(--gold)}
+.price .tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--gold);color:#fff;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:5px 14px;border-radius:999px;white-space:nowrap}
+.price h3{font-family:var(--serif);font-size:26px;text-align:center}
+.price .size{text-align:center;color:var(--muted);letter-spacing:.18em;font-size:13.5px;text-transform:uppercase;margin-top:3px}
+.price .amt{font-family:var(--serif);font-size:46px;text-align:center;margin-top:14px}
+.price .amt small{font-size:17px;color:var(--muted);font-family:var(--sans)}
+.price ul{list-style:none;margin:18px 0 24px;display:grid;gap:9px}
+.price li{font-size:15px;color:var(--muted);padding-left:22px;position:relative}
+.price li::before{content:"✓";position:absolute;left:0;color:var(--gold-d);font-weight:600}
+.price .btn{margin-top:auto;justify-content:center}
+.price-note{text-align:center;color:var(--muted);margin-top:22px;font-size:15.5px}
+/* details */
+.details{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.detail{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px}
+.detail h3{font-family:var(--serif);font-size:24px}
+.detail p{color:var(--muted);font-size:15.5px;margin-top:8px}
+/* faq */
+.faq{max-width:760px;margin:36px auto 0}
+details{border-bottom:1px solid var(--line);padding:18px 4px}
+summary{font-family:var(--serif);font-size:22px;font-weight:600;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+details p{color:var(--muted);margin-top:10px;font-size:16px}
+/* form */
+.formbox{max-width:680px;margin:38px auto 0;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:32px 30px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+.field label{font-size:13.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.field input,.field select,.field textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.field textarea{min-height:96px;resize:vertical}
+.formbox .btn{width:100%;justify-content:center;margin-top:20px}
+.handoffs{display:none;margin-top:18px;border-top:1px dashed var(--line);padding-top:18px}
+.handoffs.show{display:block}
+.handoffs p{font-size:15px;color:var(--muted);margin-bottom:12px;white-space:pre-line}
+.hrow{display:flex;gap:11px;flex-wrap:wrap}
+.hrow .btn{width:auto;margin-top:0;flex:1;justify-content:center}
+/* footer */
+footer{background:var(--ink);color:#EDE6DA;margin-top:0}
+footer .wrap{padding-top:48px;padding-bottom:34px;text-align:center}
+footer .fname{font-family:var(--serif);font-size:32px}
+footer .ftag{font-style:italic;font-family:var(--serif);font-size:19px;color:#CBB894}
+footer nav{display:flex;gap:24px;justify-content:center;margin-top:20px;flex-wrap:wrap}
+footer nav a{color:#EDE6DA;text-decoration:none;font-size:15px}
+footer .fine{margin-top:26px;font-size:13.5px;color:#9A8C7A}
+@media(max-width:960px){
+  .prices{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .details{grid-template-columns:1fr}
+  .gal{grid-template-columns:1fr 1fr}
+}
+@media(max-width:860px){
+  nav.mainnav,.hcta{display:none}
+  .burger{display:inline-flex}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-ph img{height:420px}
+  .split{grid-template-columns:1fr}
+  .split .ph{height:320px}
+}
+@media(max-width:600px){
+  .prices,.steps,.gal,.fgrid{grid-template-columns:1fr}
+  .gal figure{height:300px}
+  .sec{padding:46px 0}
+  .brand .bname{font-size:22px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hbar">
+    <a class="brand" href="#top">
+      <span class="bname">Cathartic Expressions</span>
+      <span class="bsub">By Catalina</span>
+    </a>
+    <nav class="mainnav">
+      <a href="#gallery">Gallery</a>
+      <a href="#how">How It Works</a>
+      <a href="#sizes">Sizes &amp; Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-dark hcta" href="#start">Start Your Piece</a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mmenu" id="mmenu">
+    <a href="#gallery">Gallery</a>
+    <a href="#how">How It Works</a>
+    <a href="#sizes">Sizes &amp; Pricing</a>
+    <a href="#faq">FAQ</a>
+    <a href="#start">Start Your Piece</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Your kids' art belongs <em>on the wall.</em></h1>
+      <p class="sub">Every parent has one: the shoebox. Years of drawings, paintings, handprints and love notes, too precious to throw away and too piled up to enjoy. Catalina takes that box and hand layers the originals into one beautiful canvas, sealed to last and ready to hang.</p>
+      <div class="cta">
+        <a class="btn btn-dark" href="#start">Start Your Piece</a>
+        <a class="btn btn-line" href="#sizes">See Sizes &amp; Pricing</a>
+      </div>
+      <p class="note">Handmade from your child's original artwork. Never a print, never a copy.</p>
+    </div>
+    <div class="hero-ph">
+      <img src="images/piece-pink.jpg" alt="A finished Cathartic Expressions canvas made from a child's original drawings, paintings and photos">
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <span><b>✦</b> Original artwork, never copies</span>
+    <span><b>✦</b> Hand layered by Catalina</span>
+    <span><b>✦</b> Photo proof before sealing</span>
+    <span><b>✦</b> Unused pieces returned</span>
+  </div>
+</div>
+
+<section class="sec" id="story">
+  <div class="wrap">
+    <div class="split">
+      <div class="ph"><img src="images/pieces-both.jpg" alt="Two finished canvases side by side, each one made from a child's collected artwork" loading="lazy"></div>
+      <div class="tx">
+        <p class="kicker">The Shoebox Problem</p>
+        <h2>Too precious to toss.<br>Too piled up to love.</h2>
+        <p>Children make art faster than any fridge can hold it. So it goes into a box, and the box goes into a closet, and the years stack up where nobody can see them.</p>
+        <p>Catalina reads through every piece you send, the masterpieces and the scribbles alike, and composes them into a single piece of art that tells the story of your child's imagination. Then she seals it under a protective finish, so the colors and the memories stay exactly as they are.</p>
+        <p class="sig">"Every box tells a story. I just give it a wall." — Catalina</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="gallery" style="background:var(--paper);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <p class="kicker">The Work</p>
+    <h2>Recent pieces</h2>
+    <p class="lead">Each canvas is one of a kind, built entirely from one child's own artwork, photos and keepsakes.</p>
+    <div class="gal">
+      <figure><img src="images/piece-pink.jpg" alt="Pink framed canvas collage of a young girl's drawings and photos" loading="lazy"><figcaption>The Pink Years</figcaption></figure>
+      <figure><img src="images/piece-teal.jpg" alt="Teal framed canvas collage of a child's drawings, handprints and paintings" loading="lazy"><figcaption>The Teal Years</figcaption></figure>
+      <figure><img src="images/detail-face.jpg" alt="Detail of a child's portrait drawing layered into a canvas" loading="lazy"><figcaption>Detail: the portraits</figcaption></figure>
+      <figure><img src="images/detail-bee.jpg" alt="Detail of a smiling bee drawing and a paper donut in a collage" loading="lazy"><figcaption>Detail: the characters</figcaption></figure>
+      <figure><img src="images/detail-robot.jpg" alt="Detail of a robot drawing and a painted handprint in a collage" loading="lazy"><figcaption>Detail: robots &amp; handprints</figcaption></figure>
+      <figure><img src="images/detail-butterfly.jpg" alt="Detail of a colorful butterfly drawing layered into a canvas" loading="lazy"><figcaption>Detail: the butterflies</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="how">
+  <div class="wrap">
+    <p class="kicker">How It Works</p>
+    <h2>From closet to wall in four steps</h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Pick your size</h3><p>Choose the canvas size that fits your wall and your box. Reserve your spot with a deposit that comes off your total.</p></div>
+      <div class="step"><div class="n">2</div><h3>Mail the box</h3><p>Fill a box with drawings, paintings, school notes, cards and photos, and mail it to Catalina. Locals can drop off in person.</p></div>
+      <div class="step"><div class="n">3</div><h3>Approve the layout</h3><p>Catalina composes your piece by hand and sends you a photo proof. Nothing is sealed until you love how it looks.</p></div>
+      <div class="step"><div class="n">4</div><h3>Hang it up</h3><p>Your finished canvas arrives sealed, protected and ready to hang, with every unused piece returned to you.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="sizes" style="background:var(--paper);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <p class="kicker">Sizes &amp; Pricing</p>
+    <h2>Choose your canvas</h2>
+    <p class="lead">Every price includes Catalina's hand composition, your photo proof, the protective sealed finish, ready to hang hardware, and return of all unused artwork.</p>
+    <div class="prices">
+      <div class="price">
+        <h3>The Keepsake</h3><p class="size">16 × 20 inches</p>
+        <p class="amt">$249</p>
+        <ul>
+          <li>Holds about 15 to 25 pieces</li>
+          <li>Perfect first piece or gift</li>
+          <li>One child's artwork</li>
+          <li>Photo proof before sealing</li>
+        </ul>
+        <a class="btn btn-line" href="#start">Start With This Size</a>
+      </div>
+      <div class="price hot">
+        <span class="tag">Most Loved</span>
+        <h3>The Classic</h3><p class="size">20 × 24 inches</p>
+        <p class="amt">$349</p>
+        <ul>
+          <li>Holds about 25 to 40 pieces</li>
+          <li>One child, or siblings together</li>
+          <li>Room for photos and notes</li>
+          <li>Photo proof before sealing</li>
+        </ul>
+        <a class="btn btn-dark" href="#start">Start With This Size</a>
+      </div>
+      <div class="price">
+        <h3>The Statement</h3><p class="size">24 × 36 inches</p>
+        <p class="amt">$499</p>
+        <ul>
+          <li>Holds about 40 to 60 pieces</li>
+          <li>Years of art in one piece</li>
+          <li>Siblings together welcome</li>
+          <li>Photo proof before sealing</li>
+        </ul>
+        <a class="btn btn-line" href="#start">Start With This Size</a>
+      </div>
+      <div class="price">
+        <h3>The Grand</h3><p class="size">30 × 40 inches</p>
+        <p class="amt">$699</p>
+        <ul>
+          <li>Holds about 60 to 90 pieces</li>
+          <li>The whole shoebox, and then some</li>
+          <li>A true centerpiece for the home</li>
+          <li>Photo proof before sealing</li>
+        </ul>
+        <a class="btn btn-line" href="#start">Start With This Size</a>
+      </div>
+    </div>
+    <p class="price-note">Bigger or custom sizes are quoted by request. A $75 deposit reserves your spot and comes off your total. Need it for a birthday or Mother's Day? Ask about rush timing.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <p class="kicker">Good To Know</p>
+    <h2>Made with care, start to finish</h2>
+    <div class="details">
+      <div class="detail"><h3>The originals, always</h3><p>Your child's actual drawings go into the piece, trimmed and layered by hand. This is the real artwork, not a scan or a print of it.</p></div>
+      <div class="detail"><h3>Nothing sealed without you</h3><p>Catalina sends a photo of the finished layout before anything is permanent. Want a piece moved or swapped? That is the moment.</p></div>
+      <div class="detail"><h3>Everything else comes home</h3><p>Any artwork that does not make the final composition is carefully packed and returned with your finished canvas.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="background:var(--paper);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <p class="kicker">Questions</p>
+    <h2>Before you send the box</h2>
+    <div class="faq">
+      <details><summary>What can I put in the box?</summary><p>Drawings, paintings, handprints, school worksheets, notes, cards, certificates and printed photos. If it is flat and it matters to your family, it can go in the piece. Oversized or 3D items can often be photographed and honored in the layout, just ask.</p></details>
+      <details><summary>Will my child's artwork be cut?</summary><p>Yes, pieces are trimmed and shaped so the composition works as one artwork. That is why you approve a photo proof of the full layout before Catalina seals anything. Nothing is final until you say yes.</p></details>
+      <details><summary>Can siblings share one canvas?</summary><p>Absolutely. Many families combine two or three children into one piece, or order one canvas per child so each has their own. Tell Catalina whose work is whose when you send the box.</p></details>
+      <details><summary>How long does it take?</summary><p>Most pieces are finished four to six weeks after your box arrives, depending on size and the season. Holiday spots fill early, and rush timing is sometimes available for a fee.</p></details>
+      <details><summary>How does shipping work?</summary><p>You mail your box to Catalina at your cost, and your finished canvas is shipped back to you carefully packed, with tracking. Local drop off and pick up can be arranged.</p></details>
+      <details><summary>Can I give this as a gift?</summary><p>Yes, and grandparents are the most gifted of all. Start a piece for someone below and note that it is a gift, and Catalina will help you time it.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="start">
+  <div class="wrap">
+    <p class="kicker">Start Your Piece</p>
+    <h2>Tell Catalina about your box</h2>
+    <p class="lead">Share a few details and Catalina will write back with the mailing address, your deposit link, and answers to anything you asked. Prefer to talk first? Text or call Catalina at <a href="tel:+12396876013" style="color:var(--gold-d);font-weight:600;text-decoration:none">(239) 687-6013</a>.</p>
+    <form class="formbox" id="startForm">
+      <div class="fgrid">
+        <div class="field"><label for="fname">Your name</label><input id="fname" required autocomplete="name"></div>
+        <div class="field"><label for="fphone">Phone</label><input id="fphone" type="tel" autocomplete="tel"></div>
+        <div class="field full"><label for="femail">Email</label><input id="femail" type="email" required autocomplete="email"></div>
+        <div class="field"><label for="fsize">Canvas size</label>
+          <select id="fsize">
+            <option>The Keepsake, 16 × 20 — $249</option>
+            <option selected>The Classic, 20 × 24 — $349</option>
+            <option>The Statement, 24 × 36 — $499</option>
+            <option>The Grand, 30 × 40 — $699</option>
+            <option>Not sure yet, help me choose</option>
+          </select>
+        </div>
+        <div class="field"><label for="fkids">Child or children</label><input id="fkids" placeholder="Names and ages"></div>
+        <div class="field full"><label for="fmsg">Anything Catalina should know?</label><textarea id="fmsg" placeholder="A deadline, a favorite piece that must be front and center, a gift for grandma..."></textarea></div>
+      </div>
+      <button class="btn btn-dark" type="submit">Send My Request</button>
+      <div class="handoffs" id="handoffs">
+        <p id="summary"></p>
+        <div class="hrow">
+          <a class="btn btn-dark" id="textBtn" href="#">Text it to Catalina</a>
+          <a class="btn btn-line" id="emailBtn" href="#">Email it to Catalina</a>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="fname">Cathartic Expressions</p>
+    <p class="ftag">Your kids' art belongs on the wall.</p>
+    <nav>
+      <a href="#gallery">Gallery</a>
+      <a href="#how">How It Works</a>
+      <a href="#sizes">Sizes &amp; Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#start">Start Your Piece</a>
+    </nav>
+    <p class="fine">© 2026 Cathartic Expressions by Catalina. Every piece handmade from original artwork.</p>
+  </div>
+</footer>
+
+<script>
+var burger = document.getElementById('burger'), mmenu = document.getElementById('mmenu');
+burger.addEventListener('click', function(){ mmenu.classList.toggle('open'); });
+mmenu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ mmenu.classList.remove('open'); }); });
+document.getElementById('startForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var name = document.getElementById('fname').value.trim(),
+      email = document.getElementById('femail').value.trim(),
+      phone = document.getElementById('fphone').value.trim(),
+      size = document.getElementById('fsize').value,
+      kids = document.getElementById('fkids').value.trim(),
+      msg = document.getElementById('fmsg').value.trim();
+  var lines = 'Hi Catalina, I would like to start a piece.\n\nName: ' + name + '\nEmail: ' + email + (phone ? '\nPhone: ' + phone : '') + '\nCanvas: ' + size + (kids ? '\nChild/children: ' + kids : '') + (msg ? '\nNotes: ' + msg : '');
+  document.getElementById('summary').textContent = 'Your request is ready. Text or email it to Catalina and she will reply with the mailing address and next steps.';
+  document.getElementById('textBtn').href = 'sms:+12396876013?&body=' + encodeURIComponent(lines);
+  document.getElementById('emailBtn').href = 'mailto:catalinajuhlz@gmail.com?subject=' + encodeURIComponent('New piece request from ' + name) + '&body=' + encodeURIComponent(lines);
+  document.getElementById('handoffs').classList.add('show');
+  document.getElementById('handoffs').scrollIntoView({behavior:'smooth', block:'center'});
+});
+</script>
+</body>
+</html>
