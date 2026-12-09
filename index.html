@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cathartic Expressions — Your Kids' Art Belongs on the Wall</title>
-<meta name="description" content="Send Catalina the shoebox of your children's artwork. She hand layers the originals into one sealed, gallery ready canvas for your wall.">
+<meta name="description" content="Send Catalina the shoebox of your children's artwork. She hand layers the originals into one resin finished, gallery ready canvas for your wall.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
@@ -101,7 +101,7 @@ nav.mainnav a:hover{color:var(--gold-d)}
 .price .btn{margin-top:auto;justify-content:center}
 .price-note{text-align:center;color:var(--muted);margin-top:22px;font-size:15.5px}
 /* details */
-.details{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.details{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
 .detail{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px}
 .detail h3{font-family:var(--serif);font-size:24px}
 .detail p{color:var(--muted);font-size:15.5px;margin-top:8px}
@@ -136,7 +136,7 @@ footer .fine{margin-top:26px;font-size:13.5px;color:#9A8C7A}
 @media(max-width:960px){
   .prices{grid-template-columns:1fr 1fr}
   .steps{grid-template-columns:1fr 1fr}
-  .details{grid-template-columns:1fr}
+  .details{grid-template-columns:1fr 1fr}
   .gal{grid-template-columns:1fr 1fr}
 }
 @media(max-width:860px){
@@ -148,7 +148,7 @@ footer .fine{margin-top:26px;font-size:13.5px;color:#9A8C7A}
   .split .ph{height:320px}
 }
 @media(max-width:600px){
-  .prices,.steps,.gal,.fgrid{grid-template-columns:1fr}
+  .prices,.steps,.gal,.fgrid,.details{grid-template-columns:1fr}
   .gal figure{height:300px}
   .sec{padding:46px 0}
   .brand .bname{font-size:22px}
@@ -237,7 +237,7 @@ footer{border-top:5px solid transparent;border-image:linear-gradient(90deg,var(-
   <div class="wrap hero-grid">
     <div>
       <h1>Your kids' art belongs <em>on the wall.</em></h1>
-      <p class="sub">Every parent has one: the shoebox. Years of drawings, paintings, handprints and love notes, too precious to throw away and too piled up to enjoy. Catalina takes that box and hand layers the originals into one beautiful canvas, sealed to last and ready to hang.</p>
+      <p class="sub">Every parent has one: the shoebox. Years of drawings, paintings, handprints and love notes, too precious to throw away and too piled up to enjoy. Catalina takes that box and hand layers the originals into one beautiful canvas, finished with a clear resin pour and ready to hang.</p>
       <div class="cta">
         <a class="btn btn-dark" href="#start">Start Your Piece</a>
         <a class="btn btn-line" href="#sizes">See Sizes &amp; Pricing</a>
@@ -267,7 +267,7 @@ footer{border-top:5px solid transparent;border-image:linear-gradient(90deg,var(-
         <p class="kicker">The Shoebox Problem</p>
         <h2>Too precious to toss.<br>Too piled up to love.</h2>
         <p>Children make art faster than any fridge can hold it. So it goes into a box, and the box goes into a closet, and the years stack up where nobody can see them.</p>
-        <p>Catalina reads through every piece you send, the masterpieces and the scribbles alike, and composes them into a single piece of art that tells the story of your child's imagination. Then she seals it under a protective finish, so the colors and the memories stay exactly as they are.</p>
+        <p>Catalina reads through every piece you send, the masterpieces and the scribbles alike, and composes them into a single piece of art that tells the story of your child's imagination. Then she pours a clear resin finish over the whole piece. It dries to a hard, glossy, glass like coat that protects the artwork, deepens the colors, and keeps the memories exactly as they are.</p>
         <p class="sig">"Every box tells a story. I just give it a wall." — Catalina</p>
       </div>
     </div>
@@ -298,7 +298,7 @@ footer{border-top:5px solid transparent;border-image:linear-gradient(90deg,var(-
       <div class="step"><div class="n">1</div><h3>Pick your size</h3><p>Choose the canvas size that fits your wall and your box. Reserve your spot with a deposit that comes off your total.</p></div>
       <div class="step"><div class="n">2</div><h3>Mail the box</h3><p>Fill a box with drawings, paintings, school notes, cards and photos, and mail it to Catalina. Locals can drop off in person.</p></div>
       <div class="step"><div class="n">3</div><h3>Approve the layout</h3><p>Catalina composes your piece by hand and sends you a photo proof. Nothing is sealed until you love how it looks.</p></div>
-      <div class="step"><div class="n">4</div><h3>Hang it up</h3><p>Your finished canvas arrives sealed, protected and ready to hang, with every unused piece returned to you.</p></div>
+      <div class="step"><div class="n">4</div><h3>Hang it up</h3><p>Your finished canvas arrives resin sealed, protected and ready to hang, with every unused piece returned to you.</p></div>
     </div>
   </div>
 </section>
@@ -307,7 +307,7 @@ footer{border-top:5px solid transparent;border-image:linear-gradient(90deg,var(-
   <div class="wrap">
     <p class="kicker">Sizes &amp; Pricing</p>
     <h2>Choose your canvas</h2>
-    <p class="lead">Every price includes Catalina's hand composition, your photo proof, the protective sealed finish, ready to hang hardware, and return of all unused artwork.</p>
+    <p class="lead">Every price includes Catalina's hand composition, your photo proof, the hand poured resin finish, ready to hang hardware, and return of all unused artwork.</p>
     <div class="prices">
       <div class="price">
         <h3>The Keepsake</h3><p class="size">16 × 20 inches</p>
@@ -365,6 +365,7 @@ footer{border-top:5px solid transparent;border-image:linear-gradient(90deg,var(-
     <h2>Made with care, start to finish</h2>
     <div class="details">
       <div class="detail"><h3>The originals, always</h3><p>Your child's actual drawings go into the piece, trimmed and layered by hand. This is the real artwork, not a scan or a print of it.</p></div>
+      <div class="detail"><h3>Finished in resin</h3><p>Every piece is completed with a clear resin pour, hand applied over the finished layout. It cures to a smooth, glossy, glass like surface that protects the originals from fading, moisture and everyday wear.</p></div>
       <div class="detail"><h3>Nothing sealed without you</h3><p>Catalina sends a photo of the finished layout before anything is permanent. Want a piece moved or swapped? That is the moment.</p></div>
       <div class="detail"><h3>Everything else comes home</h3><p>Any artwork that does not make the final composition is carefully packed and returned with your finished canvas.</p></div>
     </div>
