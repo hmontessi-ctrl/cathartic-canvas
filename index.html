@@ -217,6 +217,10 @@ footer{border-top:5px solid transparent;border-image:linear-gradient(90deg,var(-
 .split .ph{height:auto;min-height:300px;position:relative}
 .split .ph img{position:absolute;inset:0}
 .split .tx{justify-content:flex-start}
+#story .split{grid-template-columns:minmax(300px,440px) 1fr;align-items:center}
+#story .ph{height:auto;min-height:0;aspect-ratio:478/850}
+#story .ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:900px){#story .split{grid-template-columns:1fr}#story .ph{width:100%;max-width:420px;margin:0 auto}}
 </style>
 </head>
 <body>
@@ -277,7 +281,7 @@ footer{border-top:5px solid transparent;border-image:linear-gradient(90deg,var(-
 <section class="sec" id="story">
   <div class="wrap">
     <div class="split">
-      <div class="ph"><img src="images/pieces-both.jpg" alt="Two finished canvases side by side, each one made from a child's collected artwork" loading="lazy"></div>
+      <div class="ph"><video src="media/story-art.mp4" poster="images/pieces-both.jpg" autoplay muted loop playsinline preload="auto" aria-label="Close-up video panning across finished Cathartic Canvas pieces, showing the layered drawings, photos and resin shine"></video></div>
       <div class="tx">
         <p class="kicker">The Shoebox Problem</p>
         <h2>Too precious to toss.<br>Too piled up to love.</h2>
