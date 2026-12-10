@@ -101,7 +101,7 @@ nav.mainnav a:hover{color:var(--gold-d)}
 .price .btn{margin-top:auto;justify-content:center}
 .price-note{text-align:center;color:var(--muted);margin-top:22px;font-size:15.5px}
 /* details */
-.details{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.details{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
 .detail{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px}
 .detail h3{font-family:var(--serif);font-size:24px}
 .detail p{color:var(--muted);font-size:15.5px;margin-top:8px}
@@ -136,7 +136,7 @@ footer .fine{margin-top:26px;font-size:13.5px;color:#9A8C7A}
 @media(max-width:960px){
   .prices{grid-template-columns:1fr 1fr}
   .steps{grid-template-columns:1fr 1fr}
-  .details{grid-template-columns:1fr 1fr}
+  .details{grid-template-columns:1fr}
   .gal{grid-template-columns:1fr 1fr}
 }
 @media(max-width:860px){
@@ -205,11 +205,11 @@ footer{background:#0C0906}
 footer{border-top:5px solid transparent;border-image:linear-gradient(90deg,var(--pink),var(--mustard),var(--teal),var(--coral)) 1}
 .details .detail h3{color:var(--pink)}
 .details .detail:nth-child(2) h3{color:var(--teal)}
-.details .detail:nth-child(3) h3{color:var(--mustard)}
+.details .detail:nth-child(3) h3{color:var(--coral)}
 .details .detail:nth-child(4) h3{color:var(--coral)}
 .details .detail{border-top:3px solid var(--pink)}
 .details .detail:nth-child(2){border-top-color:var(--teal)}
-.details .detail:nth-child(3){border-top-color:var(--mustard)}
+.details .detail:nth-child(3){border-top-color:var(--coral)}
 .details .detail:nth-child(4){border-top-color:var(--coral)}
 .wm-grad{background:linear-gradient(92deg,var(--pink) 5%,var(--coral) 32%,var(--mustard) 55%,var(--teal) 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .defn{font-size:.95rem;color:var(--muted);letter-spacing:.02em;margin-bottom:18px}
@@ -269,7 +269,7 @@ footer{border-top:5px solid transparent;border-image:linear-gradient(90deg,var(-
   <div class="wrap">
     <span><b>✦</b> Original artwork, never copies</span>
     <span><b>✦</b> Hand layered by Catalina</span>
-    <span><b>✦</b> Photo proof before sealing</span>
+    <span><b>✦</b> Sealed in clear resin</span>
     <span><b>✦</b> Unused pieces returned</span>
   </div>
 </div>
@@ -312,7 +312,7 @@ footer{border-top:5px solid transparent;border-image:linear-gradient(90deg,var(-
     <div class="steps">
       <div class="step"><div class="n">1</div><h3>Pick your size</h3><p>Choose the canvas size that fits your wall and your box. Reserve your spot with a deposit that comes off your total.</p></div>
       <div class="step"><div class="n">2</div><h3>Mail the box</h3><p>Fill a box with drawings, paintings, school notes, cards and photos, and mail it to Catalina. Locals can drop off in person.</p></div>
-      <div class="step"><div class="n">3</div><h3>Approve the layout</h3><p>Catalina composes your piece by hand and sends you a photo proof. Nothing is sealed until you love how it looks.</p></div>
+      <div class="step"><div class="n">3</div><h3>Catalina creates</h3><p>This is where you let the artist work. Catalina composes, layers and resin finishes every piece by her own eye, and no two ever come out the same.</p></div>
       <div class="step"><div class="n">4</div><h3>Hang it up</h3><p>Your finished canvas arrives resin sealed, protected and ready to hang, with every unused piece returned to you.</p></div>
     </div>
   </div>
@@ -322,7 +322,7 @@ footer{border-top:5px solid transparent;border-image:linear-gradient(90deg,var(-
   <div class="wrap">
     <p class="kicker">Sizes &amp; Pricing</p>
     <h2>Choose your canvas</h2>
-    <p class="lead">Every price includes Catalina's hand composition, your photo proof, the hand poured resin finish, ready to hang hardware, and return of all unused artwork.</p>
+    <p class="lead">Every price includes Catalina's hand composition, the hand poured resin finish, ready to hang hardware, and return of all unused artwork.</p>
     <div class="prices">
       <div class="price">
         <h3>The Keepsake</h3><p class="size">16 × 20 inches</p>
@@ -331,7 +331,7 @@ footer{border-top:5px solid transparent;border-image:linear-gradient(90deg,var(-
           <li>Holds about 15 to 25 pieces</li>
           <li>Perfect first piece or gift</li>
           <li>One child's artwork</li>
-          <li>Photo proof before sealing</li>
+          <li>Hand finished in clear resin</li>
         </ul>
         <a class="btn btn-line" href="#start">Start With This Size</a>
       </div>
@@ -343,7 +343,7 @@ footer{border-top:5px solid transparent;border-image:linear-gradient(90deg,var(-
           <li>Holds about 25 to 40 pieces</li>
           <li>One child, or siblings together</li>
           <li>Room for photos and notes</li>
-          <li>Photo proof before sealing</li>
+          <li>Hand finished in clear resin</li>
         </ul>
         <a class="btn btn-dark" href="#start">Start With This Size</a>
       </div>
@@ -354,7 +354,7 @@ footer{border-top:5px solid transparent;border-image:linear-gradient(90deg,var(-
           <li>Holds about 40 to 60 pieces</li>
           <li>Years of art in one piece</li>
           <li>Siblings together welcome</li>
-          <li>Photo proof before sealing</li>
+          <li>Hand finished in clear resin</li>
         </ul>
         <a class="btn btn-line" href="#start">Start With This Size</a>
       </div>
@@ -365,7 +365,7 @@ footer{border-top:5px solid transparent;border-image:linear-gradient(90deg,var(-
           <li>Holds about 60 to 90 pieces</li>
           <li>The whole shoebox, and then some</li>
           <li>A true centerpiece for the home</li>
-          <li>Photo proof before sealing</li>
+          <li>Hand finished in clear resin</li>
         </ul>
         <a class="btn btn-line" href="#start">Start With This Size</a>
       </div>
@@ -381,7 +381,6 @@ footer{border-top:5px solid transparent;border-image:linear-gradient(90deg,var(-
     <div class="details">
       <div class="detail"><h3>The originals, always</h3><p>Your child's actual drawings go into the piece, trimmed and layered by hand. This is the real artwork, not a scan or a print of it.</p></div>
       <div class="detail"><h3>Finished in resin</h3><p>Every piece is completed with a clear resin pour, hand applied over the finished layout. It cures to a smooth, glossy, glass like surface that protects the originals from fading, moisture and everyday wear.</p></div>
-      <div class="detail"><h3>Nothing sealed without you</h3><p>Catalina sends a photo of the finished layout before anything is permanent. Want a piece moved or swapped? That is the moment.</p></div>
       <div class="detail"><h3>Everything else comes home</h3><p>Any artwork that does not make the final composition is carefully packed and returned with your finished canvas.</p></div>
     </div>
   </div>
@@ -393,7 +392,7 @@ footer{border-top:5px solid transparent;border-image:linear-gradient(90deg,var(-
     <h2>Before you send the box</h2>
     <div class="faq">
       <details><summary>What can I put in the box?</summary><p>Drawings, paintings, handprints, school worksheets, notes, cards, certificates and printed photos. If it is flat and it matters to your family, it can go in the piece. Oversized or 3D items can often be photographed and honored in the layout, just ask.</p></details>
-      <details><summary>Will my child's artwork be cut?</summary><p>Yes, pieces are trimmed and shaped so the composition works as one artwork. That is why you approve a photo proof of the full layout before Catalina seals anything. Nothing is final until you say yes.</p></details>
+      <details><summary>Will my child's artwork be cut?</summary><p>Yes, pieces are trimmed and shaped so the composition works as one artwork. Catalina composes every piece by hand, and her eye is what you are hiring. No two pieces ever come out the same.</p></details>
       <details><summary>Can siblings share one canvas?</summary><p>Absolutely. Many families combine two or three children into one piece, or order one canvas per child so each has their own. Tell Catalina whose work is whose when you send the box.</p></details>
       <details><summary>How long does it take?</summary><p>Most pieces are finished four to six weeks after your box arrives, depending on size and the season. Holiday spots fill early, and rush timing is sometimes available for a fee.</p></details>
       <details><summary>How does shipping work?</summary><p>You mail your box to Catalina at your cost, and your finished canvas is shipped back to you carefully packed, with tracking. Local drop off and pick up can be arranged.</p></details>
