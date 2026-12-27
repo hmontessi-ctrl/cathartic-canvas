@@ -11,7 +11,7 @@
 <meta property="og:title" content="KidCats Art by Catalina — Your Kids' Art Belongs on the Wall">
 <meta property="og:description" content="Send Catalina the shoebox of your children's artwork. She hand-layers the originals into one resin-finished piece, ready to hang.">
 <meta property="og:url" content="https://kidcatsart.com/">
-<meta property="og:image" content="https://kidcatsart.com/images/piece-pink.jpg">
+<meta property="og:image" content="https://hmontessi-ctrl.github.io/cathartic-canvas/images/piece-pink.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"KidCats Art","alternateName":"KidCats Art by Catalina","url":"https://kidcatsart.com/","telephone":"+1-239-687-6013","email":"catalinajuhlz@gmail.com","description":"Hand-layered, resin-finished artwork made from children's original drawings, paintings, handprints and keepsakes.","areaServed":"Naples, Florida","sameAs":["https://www.youtube.com/@catalinasart5530"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -66,7 +66,7 @@ nav.mainnav a:hover{color:var(--gold-d)}
 .hero .cta{display:flex;gap:13px;margin-top:30px;flex-wrap:wrap}
 .hero .note{margin-top:18px;font-size:14.5px;color:var(--muted);letter-spacing:.04em}
 .hero-ph{border-radius:var(--radius);overflow:hidden;box-shadow:0 30px 60px rgba(38,32,25,.20);position:relative}
-.hero-ph{position:relative;min-height:340px}.hero-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:drift 26s ease-in-out infinite alternate}
+.hero-ph{position:relative;min-height:340px}.hero-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:drift 17s ease-in-out infinite alternate}
 @keyframes drift{from{transform:scale(1)}to{transform:scale(1.09)}}
 @media (prefers-reduced-motion:reduce){.hero-ph img{animation:none}}
 /* trust strip */
@@ -261,6 +261,16 @@ footer .socials a:hover{transform:translateY(-2px)}
 @media(max-width:860px){.cat-steps{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.cat-steps{grid-template-columns:1fr}.cat-stage{padding:26px 18px 22px}}
 @media (prefers-reduced-motion:reduce){.cat-svg .piece{transition:none}}
+
+.giftband{display:flex;align-items:center;justify-content:space-between;gap:28px;background:linear-gradient(120deg,rgba(239,106,156,.16),rgba(242,179,61,.14),rgba(67,198,184,.16));border:1px solid var(--line);border-radius:var(--radius);padding:30px}
+.giftband h2{text-align:left;margin:0;font-size:clamp(28px,3.6vw,40px)}
+.giftband p{color:var(--muted);margin-top:8px;max-width:720px}
+.giftband .btn{flex:none}
+.form-note{text-align:center;color:var(--muted);font-size:14.5px;margin-top:12px}
+.faq{max-width:none;display:grid;grid-template-columns:1fr 1fr;gap:0 34px}
+.sticky-cta{display:none}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+@media(max-width:760px){.giftband{flex-direction:column;align-items:flex-start}.faq{grid-template-columns:1fr}.sticky-cta{display:grid;transform:translateY(110%);transition:transform .3s;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:90;background:rgba(10,10,10,.96);border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:10px}.sticky-cta a{text-align:center;text-decoration:none;font-weight:600;border:1.5px solid var(--ink);border-radius:999px;padding:12px 8px}.sticky-cta a.primary{background:var(--pink);border-color:var(--pink);color:#fff}footer{padding-bottom:76px}.sticky-cta.show{transform:none}}
 </style>
 </head>
 <body>
@@ -279,7 +289,7 @@ footer .socials a:hover{transform:translateY(-2px)}
       <a href="#faq">FAQ</a>
     </nav>
     <a class="btn btn-dark hcta" href="#start">Start Your Piece</a>
-    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
   </div>
   <div class="mmenu" id="mmenu">
     <a href="#gallery">Gallery</a>
@@ -304,10 +314,10 @@ footer .socials a:hover{transform:translateY(-2px)}
         <a class="btn btn-dark" href="#start">Start Your Piece</a>
         <a class="btn btn-line" href="#sizes">See Sizes &amp; Pricing</a>
       </div>
-      <p class="note">Handmade from your child's original artwork. Never a print, never a copy.</p>
+      <p class="note">Naples, Florida &middot; Mail your box from anywhere, or drop off locally.<br>Handmade from your child's original artwork. Never a print, never a copy.</p>
     </div>
     <div class="hero-ph">
-      <img src="images/piece-pink.jpg" alt="A finished KidCats Art piece made from a child's original drawings, paintings and photos">
+      <img src="images/piece-pink.jpg" fetchpriority="high" alt="A finished KidCats Art piece made from a child's original drawings, paintings and photos">
     </div>
   </div>
 </section>
@@ -324,7 +334,7 @@ footer .socials a:hover{transform:translateY(-2px)}
 <section class="sec" id="story">
   <div class="wrap">
     <div class="split">
-      <div class="ph"><video src="media/story-art.mp4" poster="images/pieces-both.jpg" autoplay muted loop playsinline preload="auto" aria-label="Close-up video panning across finished KidCats Art pieces, showing the layered drawings, photos and resin shine"></video></div>
+      <div class="ph"><video src="media/story-art.mp4" poster="images/pieces-both.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Close-up video panning across finished KidCats Art pieces, showing the layered drawings, photos and resin shine"></video></div>
       <div class="tx">
         <p class="kicker">The Shoebox Problem</p>
         <h2>Too precious to toss.<br>Too buried to enjoy.</h2>
@@ -348,7 +358,7 @@ footer .socials a:hover{transform:translateY(-2px)}
       <figure><img src="images/piece-whole-story.jpg" alt="A finished KidCats Art collage packed with one child's drawings, notes and handprints, hanging on a wall" loading="lazy"><figcaption>The Whole Story</figcaption></figure>
       <figure><img src="images/detail-buddy.jpg" alt="Detail of a child's note reading My Dad is my best Buddy beside a blue handprint" loading="lazy"><figcaption>Detail: my best buddy</figcaption></figure>
       <figure><img src="images/detail-smiles.jpg" alt="Detail of a smiling child's self portrait drawing beside a cat illustration" loading="lazy"><figcaption>Detail: the smiles</figcaption></figure>
-      <figure><img src="images/piece-pink.jpg" alt="Pink framed canvas collage of a young girl's drawings and photos" loading="lazy"><figcaption>The Pink Years</figcaption></figure>
+      <figure><img src="images/pieces-both.jpg" alt="Two finished KidCats Art canvases showing layered children's drawings and photos" loading="lazy"><figcaption>Side by side</figcaption></figure>
       <figure><img src="images/piece-teal.jpg" alt="Teal framed canvas collage of a child's drawings, handprints and paintings" loading="lazy"><figcaption>The Teal Years</figcaption></figure>
       <figure><img src="images/detail-face.jpg" alt="Detail of a child's portrait drawing layered into a canvas" loading="lazy"><figcaption>Detail: the portraits</figcaption></figure>
       <figure><img src="images/detail-bee.jpg" alt="Detail of a smiling bee drawing and a paper donut in a collage" loading="lazy"><figcaption>Detail: the characters</figcaption></figure>
@@ -413,7 +423,7 @@ footer .socials a:hover{transform:translateY(-2px)}
           <li>Frame included</li>
           <li>Hand finished in clear resin</li>
         </ul>
-        <a class="btn btn-line" href="#start">Start With This Size</a>
+        <a class="btn btn-line size-pick" data-size="The Keepsake, 16 × 20 — $299" href="#start">Start With This Size</a>
       </div>
       <div class="price hot">
         <span class="tag">Most Loved</span>
@@ -425,7 +435,7 @@ footer .socials a:hover{transform:translateY(-2px)}
           <li>Frame included</li>
           <li>Hand finished in clear resin</li>
         </ul>
-        <a class="btn btn-dark" href="#start">Start With This Size</a>
+        <a class="btn btn-dark size-pick" data-size="The Classic, 20 × 24 — $425" href="#start">Start With This Size</a>
       </div>
       <div class="price">
         <h3>The Statement</h3><p class="size">24 × 36 inches</p>
@@ -436,7 +446,7 @@ footer .socials a:hover{transform:translateY(-2px)}
           <li>Frame included</li>
           <li>Hand finished in clear resin</li>
         </ul>
-        <a class="btn btn-line" href="#start">Start With This Size</a>
+        <a class="btn btn-line size-pick" data-size="The Statement, 24 × 36 — $625" href="#start">Start With This Size</a>
       </div>
       <div class="price">
         <h3>The Grand</h3><p class="size">30 × 40 inches</p>
@@ -447,11 +457,15 @@ footer .socials a:hover{transform:translateY(-2px)}
           <li>Frame included</li>
           <li>Hand finished in clear resin</li>
         </ul>
-        <a class="btn btn-line" href="#start">Start With This Size</a>
+        <a class="btn btn-line size-pick" data-size="The Grand, 30 × 40 — $875" href="#start">Start With This Size</a>
       </div>
     </div>
     <p class="price-note">Bigger or custom sizes are quoted by request. A $75 deposit reserves your spot and comes off your total. Need it for a birthday or Mother's Day? Ask about rush timing.</p>
   </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap"><div class="giftband"><div><h2>For the grandparent who has everything</h2><p>Turn a child's years of drawings into the gift that gets hung, not stored. Tell Catalina the occasion and date, and she will help you time it.</p></div><a class="btn btn-dark" href="#start">Start a Gift Piece</a></div></div>
 </section>
 
 <section class="sec">
@@ -489,7 +503,7 @@ footer .socials a:hover{transform:translateY(-2px)}
     <form class="formbox" id="startForm">
       <div class="fgrid">
         <div class="field"><label for="fname">Your name</label><input id="fname" required autocomplete="name"></div>
-        <div class="field"><label for="fphone">Phone</label><input id="fphone" type="tel" autocomplete="tel"></div>
+        <div class="field"><label for="fphone">Phone <span style="text-transform:none;letter-spacing:0">(optional)</span></label><input id="fphone" type="tel" autocomplete="tel"></div>
         <div class="field full"><label for="femail">Email</label><input id="femail" type="email" required autocomplete="email"></div>
         <div class="field"><label for="fsize">Canvas size</label>
           <select id="fsize">
@@ -501,9 +515,14 @@ footer .socials a:hover{transform:translateY(-2px)}
           </select>
         </div>
         <div class="field"><label for="fkids">Child or children</label><input id="fkids" placeholder="Names and ages"></div>
+        <div class="field"><label for="finterest">I am interested in</label>
+          <select id="finterest"><option>A canvas from my child's artwork</option><option>A gift piece</option><option>Break-Apart Wooden Cat updates</option><option>Just a question</option></select>
+        </div>
+        <div class="field"><label for="fdeadline">Need it by <span style="text-transform:none;letter-spacing:0">(optional)</span></label><input id="fdeadline" placeholder="Birthday, Mother's Day, date..."></div>
         <div class="field full"><label for="fmsg">Anything Catalina should know?</label><textarea id="fmsg" placeholder="A deadline, a favorite piece that must be front and center, a gift for grandma..."></textarea></div>
       </div>
       <button class="btn btn-dark" type="submit">Send My Request</button>
+      <p class="form-note">No payment on this form. Catalina replies with next steps, the mailing address, and the $75 deposit link when you are ready.</p>
       <div class="handoffs" id="handoffs">
         <p id="summary"></p>
         <div class="hrow">
@@ -516,6 +535,7 @@ footer .socials a:hover{transform:translateY(-2px)}
 </section>
 
 </main>
+<div class="sticky-cta"><a href="sms:+12396876013">Text Catalina</a><a class="primary" href="#start">Start Your Piece</a></div>
 
 <footer>
   <div class="wrap">
@@ -538,8 +558,9 @@ footer .socials a:hover{transform:translateY(-2px)}
 
 <script>
 var burger = document.getElementById('burger'), mmenu = document.getElementById('mmenu');
-burger.addEventListener('click', function(){ mmenu.classList.toggle('open'); });
-mmenu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ mmenu.classList.remove('open'); }); });
+burger.addEventListener('click', function(){ var open=mmenu.classList.toggle('open'); burger.setAttribute('aria-expanded',open?'true':'false'); });
+mmenu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ mmenu.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }); });
+document.querySelectorAll('.size-pick').forEach(function(a){ a.addEventListener('click', function(){ document.getElementById('fsize').value=a.dataset.size; }); });
 document.getElementById('startForm').addEventListener('submit', function(e){
   e.preventDefault();
   var name = document.getElementById('fname').value.trim(),
@@ -547,8 +568,10 @@ document.getElementById('startForm').addEventListener('submit', function(e){
       phone = document.getElementById('fphone').value.trim(),
       size = document.getElementById('fsize').value,
       kids = document.getElementById('fkids').value.trim(),
+      interest = document.getElementById('finterest').value,
+      deadline = document.getElementById('fdeadline').value.trim(),
       msg = document.getElementById('fmsg').value.trim();
-  var lines = 'Hi Catalina, I would like to start a piece.\n\nName: ' + name + '\nEmail: ' + email + (phone ? '\nPhone: ' + phone : '') + '\nCanvas: ' + size + (kids ? '\nChild/children: ' + kids : '') + (msg ? '\nNotes: ' + msg : '');
+  var lines = 'Hi Catalina, I would like to start a piece.\n\nName: ' + name + '\nEmail: ' + email + (phone ? '\nPhone: ' + phone : '') + '\nInterested in: ' + interest + '\nCanvas: ' + size + (deadline ? '\nNeed it by: ' + deadline : '') + (kids ? '\nChild/children: ' + kids : '') + (msg ? '\nNotes: ' + msg : '');
   document.getElementById('summary').textContent = 'Your request is ready. Text or email it to Catalina and she will reply with the mailing address and next steps.';
   document.getElementById('textBtn').href = 'sms:+12396876013?&body=' + encodeURIComponent(lines);
   document.getElementById('emailBtn').href = 'mailto:catalinajuhlz@gmail.com?subject=' + encodeURIComponent('New piece request from ' + name) + '&body=' + encodeURIComponent(lines);
@@ -556,6 +579,7 @@ document.getElementById('startForm').addEventListener('submit', function(e){
   document.getElementById('handoffs').scrollIntoView({behavior:'smooth', block:'center'});
 });
 
+var stickyCta=document.querySelector('.sticky-cta');function toggleSticky(){if(stickyCta)stickyCta.classList.toggle('show',window.scrollY>620);}window.addEventListener('scroll',toggleSticky,{passive:true});toggleSticky();
 var catStage=document.getElementById('catStage'),catToggle=document.getElementById('catToggle');
 if(catStage&&catToggle){catToggle.addEventListener('click',function(){var apart=catStage.classList.toggle('apart');catToggle.setAttribute('aria-pressed',apart?'true':'false');catToggle.textContent=apart?'Put It Back Together':'Break It Apart';});}
 </script>
